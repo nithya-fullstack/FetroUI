@@ -1,0 +1,39 @@
+.siderContainer {
+  position: relative;
+  padding: 12px;
+  background-color: transparent;
+  position: relative;
+  transition: all 0.3s ease;
+  z-index: 100;
+
+  &.hideNav {
+    position: absolute;
+    left: -300px;
+  }
+
+  &.showNav {
+    left: 0;
+  }
+
+  .closeBtn {
+    position: absolute;
+    top: 10px;
+    right: 10px;
+    display: none;
+  }
+}
+
+@media (max-width: 1200px) {
+  .siderContainer {
+    position: absolute;
+    left: 0;
+
+    .closeBtn {
+      display: block;
+    }
+
+    .custom-collapse-btn {
+      display: none;
+    }
+  }
+}

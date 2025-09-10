@@ -1,0 +1,158 @@
+.container {
+  display: flex;
+  min-height: 100vh;
+  background: #fff7f0;
+}
+
+.left {
+  flex: 1;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 60px;
+}
+
+.formBox {
+  max-width: 380px;
+  width: 100%;
+  padding: 30px;
+  border-radius: 12px;
+}
+.subtext {
+  color: #808080;
+  text-align: center;
+  margin-bottom: 10;
+  font-weight: 400;
+  font-size: 13px;
+}
+
+.extra {
+  display: flex;
+  justify-content: flex-end;
+  margin-bottom: 15px;
+}
+
+.loginBtn {
+  background-color: #f46d1d !important;
+  border: none !important;
+  font-weight: 600;
+  height: 44px !important;
+}
+
+.loginBtn:hover {
+  background-color: #d9590f !important;
+}
+
+.footerText {
+  margin-top: 10px;
+  text-align: center;
+}
+.footerText Link {
+  color: #d9590f;
+}
+.customLink {
+  color: #df7626 !important;
+  text-decoration: none;
+  font-weight: 500;
+}
+
+.customLink:hover {
+  color: #df7626 !important;
+  text-decoration: underline;
+}
+
+.right {
+  flex: 1;
+  position: relative;
+  display: flex;
+  justify-content: flex-start;
+  align-items: flex-start;
+  overflow: hidden;
+  min-height: 400px;
+}
+
+.right img {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  z-index: 1;
+}
+
+.rightOverlay {
+  position: absolute;
+  top: 40px;
+  right: 40px;
+  z-index: 2;
+  text-align: right;
+  color: #fff;
+}
+
+.brand span {
+  font-size: 30px;
+  font-weight: 600;
+  color: #fff;
+  margin-left: 5px;
+}
+
+.brand strong {
+  font-size: 26px;
+  font-weight: 700;
+  color: #f46d1d;
+}
+
+.subtitle {
+  font-size: 14px;
+  color: #070808;
+  margin-top: 8px;
+  font-weight: 500;
+}
+
+@media (max-width: 992px) {
+  .container {
+    flex-direction: column;
+  }
+
+  .left {
+    padding: 30px;
+  }
+
+  .formBox {
+    max-width: 100%;
+    width: 100%;
+  }
+
+  .right {
+    width: 100%;
+    min-height: 300px;
+  }
+
+  .rightOverlay {
+    top: 20px;
+    right: 20px;
+    text-align: right;
+  }
+}
+
+@media (max-width: 600px) {
+  .rightOverlay {
+    top: 20px;
+    right: 50%;
+    transform: translateX(50%);
+    text-align: center;
+  }
+
+  .brand strong {
+    font-size: 22px;
+  }
+
+  .brand span {
+    font-size: 18px;
+  }
+
+  .subtitle {
+    font-size: 12px;
+  }
+}

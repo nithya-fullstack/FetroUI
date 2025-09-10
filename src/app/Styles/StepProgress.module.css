@@ -1,0 +1,175 @@
+.container {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 80px;
+  height: 50px;
+  position: relative;
+
+  .currentlabel {
+    display: none;
+    width: 100%;
+    position: absolute;
+    top: 60px;
+    left: 50%;
+    font-size: 18px;
+    font-weight: 500;
+    text-align: center;
+    transform: translateX(-50%);
+  }
+  .innerCon {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    width: 800px;
+  }
+  .stepWrapper {
+    display: flex;
+    align-items: center;
+    position: relative;
+    flex: 1;
+
+    .waitingcircle {
+      width: 20px;
+      height: 20px;
+      /* border: 2px solid #f97316; orange border */
+      border-radius: 50%;
+      background: rgb(223, 118, 38, 0.3); /* light orange background */
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      position: relative;
+      z-index: 1;
+
+      .label {
+        margin-top: 6px;
+        font-size: 14px;
+        color: #9ca3af; /* gray */
+        position: absolute;
+        top: 30px;
+        white-space: nowrap;
+      }
+    }
+
+    .circle {
+      width: 20px;
+      height: 20px;
+      border: 2px solid #f97316; /* orange border */
+      border-radius: 50%;
+      background: #fef3e6; /* light orange background */
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      position: relative;
+      z-index: 1;
+
+      .label {
+        margin-top: 6px;
+        font-size: 14px;
+        color: #9ca3af; /* gray */
+        position: absolute;
+        top: 28px;
+        white-space: nowrap;
+      }
+
+      .labelActive {
+        color: #000; /* active label */
+        font-weight: 500;
+      }
+    }
+
+    .finishCon {
+      width: 22px;
+      height: 22px;
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      position: relative;
+      z-index: 1;
+      overflow: visible;
+      .finishIcon {
+        position: absolute;
+        width: 30px;
+        height: 30px;
+        font-size: 30px;
+        color: var(--color-primary);
+      }
+
+      .label {
+        margin-top: 12px;
+        font-size: 14px;
+        color: #000; /* active label */
+        font-weight: 500;
+        position: absolute;
+        top: 26px;
+        white-space: nowrap;
+      }
+    }
+
+    .active {
+      border-color: #f97316;
+    }
+
+    .innerCircle {
+      width: 10px;
+      height: 10px;
+      background: #f97316;
+      border-radius: 50%;
+    }
+  }
+
+  .stepWrapper:last-child {
+    flex: unset;
+  }
+
+  .lineCon {
+    position: relative;
+    flex: 1;
+    .line {
+      height: 2px;
+      background-color: rgba(0, 0, 0, 0.08); /* light line */
+      margin: 0 6px;
+      z-index: 0;
+    }
+
+    .finishLine {
+      height: 2px;
+      background-color: var(--color-primary); /* light line */
+      /* margin: 0 8px; */
+      z-index: 0;
+      position: absolute;
+      top: 0;
+      left: 8px;
+    }
+  }
+}
+
+/* Small Mobile Portrait (320px - 479px) */
+@media (max-width: 590px) {
+  .container {
+    margin-bottom: 40px;
+
+    .currentlabel{
+      display: block;
+    }
+  }
+  .container .stepWrapper .label {
+    display: none;
+  }
+  .container .circle,
+  .container .waitingcircle,
+  .container .finishCon {
+    width: 18px;
+    height: 18px;
+  }
+  .container .innerCircle {
+    width: 8px;
+    height: 8px;
+  }
+  .container .finishCon .finishIcon {
+    width: 24px;
+    height: 24px;
+    font-size: 24px;
+  }
+}
